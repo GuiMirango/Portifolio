@@ -1,0 +1,80 @@
+{
+  "coque": {
+    "cor": {
+      "preto": {
+        "nome": "Preto Arquibancada",
+        "hex": "#050505",
+        "rgb": [
+          5,
+          5,
+          5
+        ],
+        "cmyk": [
+          0,
+          0,
+          0,
+          100
+        ],
+        "pantone_referencia": "Black 6 C",
+        "uso": "60% · fundo principal, texto sobre claro",
+        "cmyk_fundo_grande": [
+          60,
+          40,
+          40,
+          100
+        ]
+      },
+      "branco": {
+        "nome": "Branco Papel",
+        "hex": "#FDFFFF",
+        "rgb": [
+          253,
+          255,
+          255
+        ],
+        "cmyk": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "pantone_referencia": "— (papel ou tinta branca)",
+        "uso": "fundo de notícia, texto sobre preto"
+      },
+      "amarelo": {
+        "nome": "Amarelo Coque",
+        "hex": "#F2CF0C",
+        "rgb": [
+          242,
+          207,
+          12
+        ],
+        "cmyk": [
+          2,
+          16,
+          100,
+          0
+        ],
+        "pantone_referencia": "7405 C",
+        "uso": "o C do logo, placar, destaque, campanha"
+      },
+      "ciano": {
+        "nome": "Ciano Gráfica",
+        "hex": "#0CEBF2",
+        "rgb": [
+          12,
+          235,
+          242
+        ],
+        "cmyk": [
+          65,
+          0,
+          12,
+          0
+        ],
+        "pantone_referencia": "311 C",
+        "uso": "o q do logo, dados, serviço, links"
+      }
+    }
+  }
+}
